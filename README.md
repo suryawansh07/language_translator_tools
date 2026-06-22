@@ -1,2 +1,2 @@
-# HorizonTechx_Language_translation_tool
+# HorizonTechx_Language_translation_tools
 Used to translate languages from one to another
